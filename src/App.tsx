@@ -1,8 +1,8 @@
 import { ArrowUp } from "lucide-react";
-import { useState } from "react";
+// import { useState } from "react";
 
 function App() {
-  const [open, setOpen] = useState<boolean>(false);
+  // const [open, setOpen] = useState<boolean>(false);
 
   return (
     <div className="w-screen h-screen ">
