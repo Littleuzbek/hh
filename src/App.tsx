@@ -18,13 +18,13 @@ function App() {
           <ArrowUp className="size-full" />
         </div>
 
-        <div className="w-[50px] h-[50px] bg-[red] rounded-full absolute bottom-[8rem] right-[1rem]">
+        <div className="w-[50px] h-[50px] bg-[red] rounded-full absolute bottom-[8rem] ">
           <ArrowUp className="size-full" />
         </div>
         <div className="w-[50px] h-[50px] bg-[red] rounded-full absolute bottom-[6.5rem] right-[6.5rem]">
           <ArrowUp className="size-full" />
         </div>
-        <div className="w-[50px] h-[50px] bg-[red] rounded-full absolute bottom-[1rem] right-[8rem]">
+        <div className="w-[50px] h-[50px] bg-[red] rounded-full absolute  right-[8rem]">
           <ArrowUp className="size-full" />
         </div>
       </div>
