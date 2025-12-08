@@ -1,1 +1,87 @@
 @import "tailwindcss";
+
+.mobileList > div {
+  transition: 0.5s all;
+}
+
+.mobileList > div:nth-of-type(1) {
+  animation: btn1 0.3s ease forwards;
+}
+
+.mobileList > div:nth-of-type(2) {
+  animation: btn2 0.3s ease forwards;
+}
+
+.mobileList > div:nth-of-type(3) {
+  animation: btn3 0.3s ease forwards;
+}
+
+.mobileList > div:nth-of-type(4) {
+  animation: btn4 0.3s ease forwards;
+}
+
+.mobileList > div:nth-of-type(5) {
+  animation: btn5 0.3s ease forwards;
+}
+
+.mobileList > div:nth-of-type(6) {
+  animation: btn6 0.3s ease forwards;
+}
+
+@keyframes btn1 {
+  from {
+    bottom: 0;
+  }
+  to {
+    bottom: 4rem;
+  }
+}
+
+@keyframes btn2 {
+  from {
+    bottom: 0;
+    right: 0;
+  }
+  to {
+    bottom: 3.5rem;
+    right: 3.5rem;
+  }
+}
+
+@keyframes btn3 {
+  from {
+    right: 0;
+  }
+  to {
+    right: 4rem;
+  }
+}
+
+@keyframes btn4 {
+  from {
+    bottom: 0;
+  }
+  to {
+    bottom: 8rem;
+  }
+}
+
+@keyframes btn5 {
+  from {
+    bottom: 0rem;
+    right: 0rem;
+  }
+  to {
+    bottom: 6.5rem;
+    right: 6.5rem;
+  }
+}
+
+@keyframes btn6 {
+  from {
+    right: 0;
+  }
+  to {
+    right: 8rem;
+  }
+}
