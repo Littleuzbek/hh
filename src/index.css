@@ -1,9 +1,5 @@
 @import "tailwindcss";
 
-.mobileList > div {
-  transition: 0.5s all;
-}
-
 .mobileList > div:nth-of-type(1) {
   animation: btn1 0.3s ease forwards;
 }

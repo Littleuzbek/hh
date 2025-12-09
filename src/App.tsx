@@ -1,4 +1,12 @@
-import { ArrowUp, Heart, House, ListFilter, ShoppingCart, User, X } from "lucide-react";
+import {
+  ArrowUp,
+  Heart,
+  House,
+  ListFilter,
+  ShoppingCart,
+  User,
+  X,
+} from "lucide-react";
 import uzFlag from "./assets/lgUZ.webp";
 // import ruFlag from "./assets/lgRU.png";
 // import krFlag from "./assets/lgKR.jpg";
@@ -10,36 +18,36 @@ function App() {
 
   return (
     <div className="w-screen h-screen ">
-      <div className="inset-px bg-black/40 absolute"></div>
+      {open && <div className="inset-px bg-black/40 absolute" onClick={() => setOpen(false)}></div>}
       <div
-        className="size-[50px] bg-[red] rounded-full grid place-items-center absolute bottom-[10px] right-[10px] mobileList"
+        className="size-[50px] bg-[rosybrown] rounded-full grid place-items-center absolute bottom-[10px] right-[10px] mobileList"
         onClick={() => setOpen(!open)}
       >
-        <Icon className="size-[50%]" />
+        <Icon className="size-[50%] text-white" />
 
-        {open &&
+        {open && (
           <>
-            <div className="size-[50px] bg-[red] rounded-full grid place-items-center absolute">
+            <div className="size-[50px] bg-[rosybrown] text-white rounded-full grid place-items-center absolute">
               <ArrowUp className="size-[60%]" />
             </div>
-            <div className="size-[50px] bg-[red] rounded-full grid place-items-center absolute">
+            <div className="size-[50px] bg-[rosybrown] text-white rounded-full grid place-items-center absolute">
               <ShoppingCart className="size-[60%]" />
             </div>
-            <div className="size-[50px] bg-[red] rounded-full grid place-items-center absolute">
+            <div className="size-[50px] bg-[rosybrown] text-white rounded-full grid place-items-center absolute">
               <House className="size-[60%]" />
             </div>
 
-            <div className="size-[50px] bg-[red] rounded-full grid place-items-center absolute">
+            <div className="size-[50px] bg-[rosybrown] text-white rounded-full grid place-items-center absolute">
               <img src={uzFlag} className="size-[60%]" />
             </div>
-            <div className="size-[50px] bg-[red] rounded-full grid place-items-center absolute bottom-[6.5rem] right-[6.5rem]">
+            <div className="size-[50px] bg-[rosybrown] text-white rounded-full grid place-items-center absolute">
               <Heart className="size-[60%] " />
             </div>
-            <div className="size-[50px] bg-[red] rounded-full grid place-items-center absolute  right-[8rem]">
+            <div className="size-[50px] bg-[rosybrown] text-white rounded-full grid place-items-center absolute">
               <User className="size-[60%]" />
             </div>
           </>
-        }
+        )}
       </div>
     </div>
   );
