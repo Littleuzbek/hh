@@ -81,3 +81,87 @@
     right: 8rem;
   }
 }
+
+
+
+.mobileListClose > div:nth-of-type(1) {
+  animation: close1 0.3s ease forwards;
+}
+
+.mobileListClose > div:nth-of-type(2) {
+  animation: close2 0.3s ease forwards;
+}
+
+.mobileListClose > div:nth-of-type(3) {
+  animation: close3 0.3s ease forwards;
+}
+
+.mobileListClose > div:nth-of-type(4) {
+  animation: close4 0.3s ease forwards;
+}
+
+.mobileListClose > div:nth-of-type(5) {
+  animation: close5 0.3s ease forwards;
+}
+
+.mobileListClose > div:nth-of-type(6) {
+  animation: close6 0.3s ease forwards;
+}
+
+@keyframes close1 {
+  from {
+    bottom: 4rem;
+  }
+  to {
+    bottom: 0;
+  }
+}
+
+@keyframes close2 {
+  from {
+    bottom: 3.5rem;
+    right: 3.5rem;
+  }
+  to {
+    bottom: 0;
+    right: 0;
+  }
+}
+
+@keyframes close3 {
+  from {
+    right: 4rem;
+  }
+  to {
+    right: 0;
+  }
+}
+
+@keyframes close4 {
+  from {
+    bottom: 8rem;
+  }
+  to {
+    bottom: 0;
+  }
+}
+
+@keyframes close5 {
+  from {
+    bottom: 6.5rem;
+    right: 6.5rem;
+  }
+  to {
+    bottom: 0rem;
+    right: 0rem;
+  }
+}
+
+@keyframes close6 {
+  from {
+    right: 8rem;
+  }
+  to {
+    right: 0;
+  }
+}
